@@ -1,0 +1,1 @@
+Como o Django foi desenvolvido no ambiente movimentado de uma redação, ele foi desenhado para tornar as tarefas comuns do desenvolvimento web rápidas e fáceis.

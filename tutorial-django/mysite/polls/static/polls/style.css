@@ -1,0 +1,8 @@
+li a {
+    color: white;
+}
+
+body {
+    background: white url("images/background-bitcoin.jpg") no-repeat;
+    background-size: cover;
+}

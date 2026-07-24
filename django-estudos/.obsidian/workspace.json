@@ -1,0 +1,168 @@
+{
+  "main": {
+    "id": "07b41beb77e2d67d",
+    "type": "split",
+    "children": [
+      {
+        "id": "a1fdb0a356d7d98c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7482db172a2c33b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "overview/Admin actions.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f56cde185a8e23c4",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b4cbbdcf592a498",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cf9596094c062c8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "faa2a0b329d347ac",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "7b5a90f00ae5f294",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 490.5
+  },
+  "right": {
+    "id": "57154b6240d4728a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca9acc50f2b6a6c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc8a122793ad99ae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "overview/Admin actions.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "e8afcd0a4e09eb0a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "overview/Admin actions.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "e62ccc689603fa99",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "00a4e99b999323b3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "overview/Admin actions.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "c7482db172a2c33b",
+  "lastOpenFiles": [
+    "overview/Django em um relance.md",
+    "overview/Escrevendo sua primeira aplicação Django, parte 2.md",
+    "overview/Escrevendo sua primeira app Django, parte 3.md",
+    "overview/Admin actions.md",
+    "overview/Escrevendo seu primeiro aplicativo Django, parte 7.md",
+    "Pasted image 20240324131219.png",
+    "overview/images",
+    "overview/images/Pasted image 20240324125649.png",
+    "overview/images/Pasted image 20240324125636.png",
+    "overview/Escrevendo seu primeiro aplicativo Django, parte 6.md",
+    "overview/Escrevendo sua primeira aplicação Django, parte 5.md",
+    "overview/Escrevendo seu primeiro app Django, parte 1.md",
+    "overview/Escrevendo seu primeiro aplicativo Django, parte 4.md",
+    "Welcome.md",
+    "Sem título",
+    "overview"
+  ]
+}

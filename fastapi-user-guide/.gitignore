@@ -1,0 +1,8 @@
+# Ignorar diretório do ambiente virtual do Python (opcional)
+env-fast-api/
+
+# Ignorar arquivos e diretórios gerados pelo FastAPI
+__pycache__/
+*.pyc
+*.pyo
+*.env
